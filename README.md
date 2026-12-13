@@ -42,7 +42,7 @@ game, so the next step is shuffled options and harder questions.
 - `data/labels.json`: human-labeled corners, grasp points, and states
 - `make_questions.py`: builds annotated MCQ images plus `questions.json`
 - `run_vlm.py`: runs a VLM over the questions and scores by cloth state
-- `smolvla_hello.py`: minimal script that runs a small VLA (SmolVLA) on an image
+- `smolvla_init.py`: minimal script that runs a small VLA (SmolVLA) on an image
 
 ## Reproduce
 
